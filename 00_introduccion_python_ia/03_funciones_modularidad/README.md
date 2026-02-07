@@ -25,3 +25,7 @@ Dividir el código en archivos (`utils.py`, `models.py`) permite reutilizar comp
 ## Ejercicio Práctico
 
 Revisa `code/activation_funcs.py` para ver implementaciones de funciones de activación comunes.
+
+---
+**Anterior:** [Módulo 0.2: Estructuras de Datos](../02_estructuras_datos/README.md)  
+**Siguiente:** [Módulo 0.4: POO para IA](../04_poo_para_ia/README.md)

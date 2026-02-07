@@ -19,3 +19,7 @@ Este tutorial cubre:
 *   Creación de tu primer agente.
 *   Manejo de herramientas tipadas.
 *   Despliegue.
+
+---
+**Anterior:** [Módulo 5.2: OpenAI Swarm](../02_openai_agents_swarm/README.md)  
+**Siguiente:** [Módulo 5.4: Protocolo A2A](../04_protocolo_a2a/README.md)

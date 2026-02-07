@@ -26,3 +26,7 @@ Podemos exponer:
 ## Ejercicio Práctico
 
 Revisa `code/weather_server.py` para ver un servidor MCP completo que expone una herramienta de clima.
+
+---
+**Anterior:** [Módulo 4.1: Teoría MCP](../01_teoria_mcp/README.md)  
+**Siguiente:** [Módulo 4.3: Integración y Depuración](../03_integracion_depuracion/README.md)

@@ -74,3 +74,7 @@ graph TD
 Revisa los scripts en la carpeta `code/` para ver:
 1.  `check_env.py`: Un script para validar que tu entorno está correctamente configurado y detectar si estás en un entorno virtual.
 2.  `structure_demo.py`: Un ejemplo de cómo organizar importaciones en una estructura modular.
+
+---
+**Anterior:** [Módulo 0.5: Intro Librerías Data Science](../../00_introduccion_python_ia/05_intro_librerias_ds/README.md)  
+**Siguiente:** [Módulo 1.2: Sintaxis Core](../02_sintaxis_core/README.md)

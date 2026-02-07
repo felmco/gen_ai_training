@@ -41,3 +41,7 @@ OpenAI permite forzar esto con `response_format={"type": "json_object"}`.
 Revisa los scripts en `code/`:
 1.  `simple_chat.py`: Un chatbot de consola básico.
 2.  `structured_output.py`: Extracción de datos en formato JSON garantizado.
+
+---
+**Anterior:** [Módulo 1.3: Bibliotecas Esenciales](../../01_fundamentos_python/03_bibliotecas_esenciales/README.md)  
+**Siguiente:** [Módulo 2.2: Integración DeepSeek](../02_deepseek_integration/README.md)

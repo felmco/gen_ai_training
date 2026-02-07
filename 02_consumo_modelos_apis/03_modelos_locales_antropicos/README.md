@@ -25,3 +25,7 @@ Claude 3.5 Sonnet es considerado por muchos el mejor modelo para codificación y
 Revisa los scripts en `code/`:
 1.  `ollama_local.py`: Cómo conectar Python a tu servidor local de Ollama.
 2.  `anthropic_claude.py`: Uso del SDK oficial de Anthropic.
+
+---
+**Anterior:** [Módulo 2.2: Integración DeepSeek](../02_deepseek_integration/README.md)  
+**Siguiente:** [Módulo 2.4: Ingeniería de Prompts Avanzada](../04_prompt_engineering/README.md)

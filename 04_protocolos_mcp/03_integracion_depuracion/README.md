@@ -30,3 +30,7 @@ npx @modelcontextprotocol/inspector python weather_server.py
 ```
 
 Esto abrirá una interfaz web donde puedes ver la lista de herramientas y ejecutarlas con un clic.
+
+---
+**Anterior:** [Módulo 4.2: Servidores MCP](../02_servidores_mcp/README.md)  
+**Siguiente:** [Módulo 5.1: LangChain y LangGraph](../../05_sistemas_agenticos/01_langchain_langgraph/README.md)

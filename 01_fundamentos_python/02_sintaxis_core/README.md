@@ -37,3 +37,7 @@ JSON (JavaScript Object Notation) es el lenguaje universal de las APIs de IA (Op
 Revisa los scripts en `code/`:
 1.  `text_processing.py`: Técnicas de limpieza de texto y construcción de prompts.
 2.  `json_handling.py`: Manipulación robusta de JSON y manejo de errores comunes.
+
+---
+**Anterior:** [Módulo 1.1: Entorno y Configuración](../01_entorno_configuracion/README.md)  
+**Siguiente:** [Módulo 1.3: Bibliotecas Esenciales](../03_bibliotecas_esenciales/README.md)

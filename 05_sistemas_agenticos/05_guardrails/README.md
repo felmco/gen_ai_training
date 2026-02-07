@@ -15,3 +15,7 @@ Capas de software que interceptan:
 
 ## Código
 Ver `code/guardrails_demo.py` para un ejemplo de implementación del patrón "Self-Check" o validación defensiva.
+
+---
+**Anterior:** [Módulo 5.4: Protocolo A2A](../04_protocolo_a2a/README.md)  
+**Siguiente:** [Módulo 6.1: Fundamentos n8n](../../06_automatizacion_n8n/01_fundamentos_n8n/README.md)

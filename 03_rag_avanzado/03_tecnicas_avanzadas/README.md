@@ -29,3 +29,7 @@ Un modelo **Reranker** (Cross-Encoder) lee la pregunta y cada documento y asigna
 ## Ejercicio Práctico
 
 Revisa `code/reranking_demo.py` para entender conceptualmente cómo el re-ranking mejora la precisión.
+
+---
+**Anterior:** [Módulo 3.2: Embeddings y Vector DBs](../02_embeddings_vector_dbs/README.md)  
+**Siguiente:** [Módulo 4.1: Teoría MCP](../../04_protocolos_mcp/01_teoria_mcp/README.md)

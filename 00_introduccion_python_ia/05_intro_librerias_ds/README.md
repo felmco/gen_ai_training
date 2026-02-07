@@ -17,3 +17,7 @@ Es vital ver qué está pasando.
 ## Ejercicio Práctico
 
 Revisa `code/numpy_intro.py` para ver la diferencia de velocidad entre listas y arrays, y una gráfica simple.
+
+---
+**Anterior:** [Módulo 0.4: POO para IA](../04_poo_para_ia/README.md)  
+**Siguiente:** [Módulo 1.1: Entorno y Configuración](../../01_fundamentos_python/01_entorno_configuracion/README.md)

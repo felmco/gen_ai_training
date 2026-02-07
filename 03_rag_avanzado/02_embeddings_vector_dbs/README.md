@@ -23,3 +23,7 @@ Las bases de datos SQL tradicionales no sirven para buscar "vectores cercanos". 
 ## Ejercicio Práctico
 
 Revisa `code/chroma_demo.py` para ver cómo usar ChromaDB para almacenar y recuperar información persistentemente.
+
+---
+**Anterior:** [Módulo 3.1: Arquitectura RAG](../01_arquitectura_rag/README.md)  
+**Siguiente:** [Módulo 3.3: Técnicas Avanzadas](../03_tecnicas_avanzadas/README.md)

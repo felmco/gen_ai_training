@@ -35,3 +35,7 @@ graph TD
 
 ## Entregable
 El código en `code/main_agent.py` es el esqueleto de esta solución. Tu tarea es completar las funciones `TODO`.
+
+---
+**Anterior:** [Módulo 6.3: Arquitectura Final](../06_automatizacion_n8n/03_arquitectura_final/README.md)  
+**Siguiente:** [Inicio del curso](../README.md)

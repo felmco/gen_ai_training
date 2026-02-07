@@ -9,8 +9,12 @@ Esta fase está diseñada para desarrolladores que necesitan refrescar o aprende
 4.  Introducción a la eficiencia numérica con NumPy.
 
 ## Módulos
-*   **0.1 Fundamentos Básicos:** El ciclo de entrenamiento simulado.
-*   **0.2 Estructuras de Datos:** Manipulación de historiales de chat y vocabularios.
-*   **0.3 Funciones:** Matemáticas de redes neuronales y tipado.
-*   **0.4 POO:** Construcción de Agentes.
-*   **0.5 Librerías DS:** Por qué Python necesita C++ (NumPy).
+*   **[Módulo 0.1: Fundamentos Básicos](./01_fundamentos_basicos/README.md)** - El ciclo de entrenamiento simulado.
+*   **[Módulo 0.2: Estructuras de Datos](./02_estructuras_datos/README.md)** - Manipulación de historiales de chat y vocabularios.
+*   **[Módulo 0.3: Funciones y Modularidad](./03_funciones_modularidad/README.md)** - Matemáticas de redes neuronales y tipado.
+*   **[Módulo 0.4: POO para IA](./04_poo_para_ia/README.md)** - Construcción de Agentes.
+*   **[Módulo 0.5: Intro Librerías Data Science](./05_intro_librerias_ds/README.md)** - Por qué Python necesita C++ (NumPy).
+
+---
+**Anterior:** [Inicio del curso](../README.md)  
+**Siguiente:** [Fase 1: Los Cimientos – Python para la Era de la IA](../01_fundamentos_python/README.md)

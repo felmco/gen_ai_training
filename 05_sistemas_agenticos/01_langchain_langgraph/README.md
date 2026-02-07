@@ -17,3 +17,7 @@ Las "Cadenas" (Chains) lineales no son suficientes para agentes autónomos que n
 ## Ejercicio Práctico
 
 Revisa `code/simple_graph.py` para ver un grafo cíclico simple que simula un agente que se autocorrige.
+
+---
+**Anterior:** [Módulo 4.3: Integración y Depuración](../../04_protocolos_mcp/03_integracion_depuracion/README.md)  
+**Siguiente:** [Módulo 5.2: OpenAI Swarm](../02_openai_agents_swarm/README.md)

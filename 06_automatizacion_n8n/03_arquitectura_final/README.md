@@ -12,3 +12,7 @@ La arquitectura final de un sistema de IA empresarial combina lo mejor de ambos 
 4.  **Delivery (n8n):** n8n toma la respuesta y la formatea (PDF, HTML) y la entrega por el canal adecuado (WhatsApp, Email).
 
 Esta separación de responsabilidades hace que el sistema sea mantenible. Los desarrolladores tocan Python; los analistas de negocio tocan n8n.
+
+---
+**Anterior:** [Módulo 6.2: Agentes en n8n](../02_agentes_n8n/README.md)  
+**Siguiente:** [Fase 7: Proyecto Capstone](../../07_proyecto_capstone/README.md)

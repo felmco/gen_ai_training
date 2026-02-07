@@ -17,3 +17,7 @@ La idea central de Swarm no es tener un agente superpoderoso, sino muchos agente
 ## Ejercicio Práctico
 
 Revisa `code/swarm_demo.py` para ver cómo implementar este patrón de traspaso de tareas.
+
+---
+**Anterior:** [Módulo 5.1: LangChain y LangGraph](../01_langchain_langgraph/README.md)  
+**Siguiente:** [Módulo 5.3: Google ADK](../03_google_adk/README.md)

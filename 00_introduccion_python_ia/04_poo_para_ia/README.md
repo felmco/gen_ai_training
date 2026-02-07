@@ -25,3 +25,7 @@ class OpenAIModel(BaseModel):
 ## Ejercicio Práctico
 
 Revisa `code/agent_class.py` para construir una estructura de Agente simple usando clases.
+
+---
+**Anterior:** [Módulo 0.3: Funciones y Modularidad](../03_funciones_modularidad/README.md)  
+**Siguiente:** [Módulo 0.5: Intro Librerías Data Science](../05_intro_librerias_ds/README.md)

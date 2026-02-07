@@ -29,3 +29,7 @@ Para conversaciones largas o documentos grandes que se reutilizan (ej. un libro 
 Revisa los scripts en `code/`:
 1.  `deepseek_chat.py`: Conexión básica usando el SDK de OpenAI modificado.
 2.  `reasoning_demo.py`: Ejemplo de cómo invocar al modelo R1.
+
+---
+**Anterior:** [Módulo 2.1: OpenAI API](../01_openai_api/README.md)  
+**Siguiente:** [Módulo 2.3: Modelos Locales y Antrópicos](../03_modelos_locales_antropicos/README.md)

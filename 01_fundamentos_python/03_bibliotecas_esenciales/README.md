@@ -39,3 +39,7 @@ Revisa los scripts en `code/`:
 2.  `pydantic_validation.py`: Validación de salidas de LLM.
 3.  `async_llm.py`: Ejecución paralela de llamadas simuladas.
 4.  `tenacity_retries.py`: Manejo robusto de errores de API.
+
+---
+**Anterior:** [Módulo 1.2: Sintaxis Core](../02_sintaxis_core/README.md)  
+**Siguiente:** [Módulo 2.1: OpenAI API](../../02_consumo_modelos_apis/01_openai_api/README.md)

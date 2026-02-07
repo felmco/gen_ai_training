@@ -35,3 +35,7 @@ El entrenamiento de una IA es esencialmente un bucle gigante.
 ## Ejercicio Práctico
 
 Revisa `code/training_loop_sim.py` para ver una simulación de un bucle de entrenamiento usando conceptos básicos.
+
+---
+**Anterior:** [Inicio del curso](../../README.md)  
+**Siguiente:** [Módulo 0.2: Estructuras de Datos](../02_estructuras_datos/README.md)

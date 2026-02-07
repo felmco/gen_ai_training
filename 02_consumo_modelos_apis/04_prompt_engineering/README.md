@@ -24,3 +24,7 @@ Una mención al futuro: DSPy busca optimizar prompts automáticamente tratando a
 ## Código Ejecutable
 
 Revisa `code/advanced_prompts.py` para ver estas técnicas en acción usando la API de OpenAI.
+
+---
+**Anterior:** [Módulo 2.3: Modelos Locales y Antrópicos](../03_modelos_locales_antropicos/README.md)  
+**Siguiente:** [Módulo 3.1: Arquitectura RAG](../../03_rag_avanzado/01_arquitectura_rag/README.md)

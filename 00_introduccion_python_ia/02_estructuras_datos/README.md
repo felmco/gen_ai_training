@@ -22,3 +22,7 @@ La estructura más importante para interactuar con APIs (JSON).
 ## Ejercicio Práctico
 
 Revisa `code/data_structs_ai.py` para ver cómo manipular historiales de chat y configuraciones de modelos.
+
+---
+**Anterior:** [Módulo 0.1: Fundamentos Básicos](../01_fundamentos_basicos/README.md)  
+**Siguiente:** [Módulo 0.3: Funciones y Modularidad](../03_funciones_modularidad/README.md)

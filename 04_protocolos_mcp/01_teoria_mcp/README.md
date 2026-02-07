@@ -28,3 +28,7 @@ MCP define tres tipos de capacidades principales:
 
 ## ¿Por qué es revolucionario?
 Antes, si querías conectar Claude a tu base de datos Postgres, tenías que esperar a que Anthropic construyera esa integración. Ahora, tú construyes un **Servidor MCP** para Postgres una vez, y funciona con Claude, con IDEs, y con cualquier futuro cliente MCP.
+
+---
+**Anterior:** [Módulo 3.3: Técnicas Avanzadas](../../03_rag_avanzado/03_tecnicas_avanzadas/README.md)  
+**Siguiente:** [Módulo 4.2: Servidores MCP](../02_servidores_mcp/README.md)

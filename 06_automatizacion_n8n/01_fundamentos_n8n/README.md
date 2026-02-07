@@ -21,3 +21,7 @@ n8n expone URLs que pueden recibir datos JSON. Esto permite que tus scripts de P
 ## Ejercicio Práctico
 
 Revisa `code/webhook_trigger.py` para ver cómo disparar un flujo de n8n desde Python.
+
+---
+**Anterior:** [Módulo 5.5: Seguridad y Guardrails](../../05_sistemas_agenticos/05_guardrails/README.md)  
+**Siguiente:** [Módulo 6.2: Agentes en n8n](../02_agentes_n8n/README.md)
